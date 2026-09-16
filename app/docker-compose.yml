@@ -1,0 +1,7 @@
+services:
+  magicplus-web:
+    build: .
+    container_name: magicplus-web
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:7110:80"
